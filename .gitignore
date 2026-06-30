@@ -1,0 +1,40 @@
+# 密钥文件 - 永不提交
+m_key.bat
+
+# IDE 和工具
+.idea/
+Thonny/
+.playwright-mcp/
+schematic_pngs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# 临时文件
+*.tmp
+*.log
+
+# 大体积第三方依赖
+yolov5-master/yolov5-master/.conda/
+m_Dog/硬件+软件/Ldog/.venv/
+
+# 原理图导出图片（PNG 太大了）
+*.png
+!*.PNG
+ESP32*.bin
+
+# 大体积 EDA 工程文件（本地备份即可）
+*.epro
+*.epro2
+*.step
+*.docx
+*.xls
+*.zip
+
+
+# 敏感配置（含 API Key、Token）
+.mcp.json
+.claude/settings.local.json
